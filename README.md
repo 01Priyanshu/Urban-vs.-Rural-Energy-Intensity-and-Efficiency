@@ -1,6 +1,6 @@
 # Urban vs. Rural Energy Intensity and Efficiency in Arizona
 
-**DSE 501: Statistics for Data Analysts — Group 19 Course Project**  
+**DSE 501: Statistics for Data Analysts — Course Project**  
 Arizona State University
 
 | Name | ASU ID | Email |
