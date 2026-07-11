@@ -3,10 +3,6 @@
 **DSE 501: Statistics for Data Analysts — Course Project**  
 Arizona State University
 
-| Name | ASU ID | Email |
-|------|--------|-------|
-| Priyanshu Patra | 1235521237 | ppatra1@asu.edu |
-
 ---
 
 ## Overview
